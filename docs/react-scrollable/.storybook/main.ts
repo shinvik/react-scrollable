@@ -2,9 +2,9 @@ import type { StorybookConfig } from '@storybook/react-vite';
 
 const config: StorybookConfig = {
   "stories": [
-    "../src/**/*.mdx",
+    "../scrollable.mdx",
     {
-      directory: '../src/stories',
+      directory: '../stories',
       files: '*.@(mdx|stories.@(js|jsx|mjs|ts|tsx))'
     }
   ],

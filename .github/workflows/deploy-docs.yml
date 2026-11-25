@@ -34,4 +34,4 @@ jobs:
           node-version: '24'
           cache: 'npm' # Adjust caching strategy and configuration if using other package managers
       - name: Deploy docs
-        run: .bin/deploy-docs.sh
+        run: docs/react-scrollable/bin/deploy-docs.sh

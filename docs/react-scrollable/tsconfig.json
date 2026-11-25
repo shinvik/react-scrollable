@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["../../packages/react-scrollable/src/*"],
+      "@shinvik/react-scrollable": ["../../packages/react-scrollable/src/index.ts"]
+    },
+    "types": ["node"]
+  },
+  "include": [".storybook/**/*.ts", "vite.config.ts"]
+}

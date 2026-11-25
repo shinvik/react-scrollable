@@ -29,3 +29,10 @@ storybook-static
 
 # env file
 .env
+
+# Turborepo cache
+.turbo
+
+# MultiTool local config
+.gigatool
+.gigacode
