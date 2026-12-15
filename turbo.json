@@ -10,10 +10,13 @@
       "outputs": []
     },
     "test": {
-      "dependsOn": ["build"],
+      "dependsOn": ["test-unit", "test-storybook"],
       "outputs": []
     },
     "test-unit": {
+      "outputs": []
+    },
+    "test-storybook": {
       "outputs": []
     },
     "build-storybook": {
