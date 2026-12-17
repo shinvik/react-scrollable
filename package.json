@@ -14,7 +14,7 @@
     "test": "turbo run test",
     "storybook": "turbo run storybook",
     "build-storybook": "turbo run build-storybook",
-    "release": "changeset version && npm install",
+    "release": "changeset version && npm install && turbo run update-readme",
     "check": "turbo run build lint test"
   },
   "devDependencies": {

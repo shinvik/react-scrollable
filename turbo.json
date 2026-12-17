@@ -16,6 +16,9 @@
     "test-unit": {
       "outputs": []
     },
+    "update-readme": {
+      "outputs": []
+    },
     "test-storybook": {
       "outputs": []
     },
