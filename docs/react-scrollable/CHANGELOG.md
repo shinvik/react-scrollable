@@ -1,5 +1,13 @@
 # @shinvik/react-scrollable-docs
 
+## 0.4.1
+
+### Patch Changes
+
+- Configure github workflow for monorepo
+- Updated dependencies
+  - @shinvik/react-scrollable@0.4.1
+
 ## 0.4.0
 
 ### Minor Changes
