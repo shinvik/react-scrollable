@@ -17,6 +17,7 @@
       "outputs": []
     },
     "update-readme": {
+      "cache": false,
       "outputs": []
     },
     "test-storybook": {
