@@ -2,7 +2,7 @@ name: Deploy docs
 on:
   push:
     tags:
-      - 'v*.*.*'
+      - '@shinvik/react-scrollable@*.*.*'
 env:
   USER_NAME: ${{ vars.USER_NAME || 'github-actions[bot]' }}
   USER_EMAIL: ${{ vars.USER_EMAIL || 'github-actions[bot]@users.noreply.github.com' }}
