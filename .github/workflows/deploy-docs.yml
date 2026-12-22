@@ -3,6 +3,8 @@ on:
   push:
     tags:
       - '@shinvik/react-scrollable@*.*.*'
+  workflow_dispatch:
+
 env:
   USER_NAME: ${{ vars.USER_NAME || 'github-actions[bot]' }}
   USER_EMAIL: ${{ vars.USER_EMAIL || 'github-actions[bot]@users.noreply.github.com' }}

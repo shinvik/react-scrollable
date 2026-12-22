@@ -19,7 +19,7 @@ package_version="v$(node -p "require('./${PACKAGE_DIR}/package.json').version")"
 # Install dependencies
 npm ci
 # Build Storybook Docs
-npm run build-storybook-docs
+npm --prefix ./docs/react-scrollable run build-storybook-docs
 
 # Checkout branch to DEPLOY_BRANCH
 if [[ -z "$DEPLOY_BRANCH" ]]; then
