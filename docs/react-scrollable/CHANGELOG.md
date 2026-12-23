@@ -1,5 +1,12 @@
 # @shinvik/react-scrollable-docs
 
+## 0.6.0
+
+### Patch Changes
+
+- Updated dependencies [873ffbd]
+  - @shinvik/react-scrollable@0.6.0
+
 ## 0.5.0
 
 ### Minor Changes

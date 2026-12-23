@@ -1,5 +1,11 @@
 # @shinvik/react-scrollable
 
+## 0.6.0
+
+### Minor Changes
+
+- 873ffbd: Add turbo task to automate tag creation on release
+
 ## 0.5.0
 
 ### Minor Changes
