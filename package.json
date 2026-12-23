@@ -10,7 +10,7 @@
     "test": "turbo run test",
     "storybook": "turbo run storybook",
     "build-storybook": "turbo run build-storybook",
-    "release": "changeset version && pnpm install && turbo run update-readme",
+    "release": "changeset version && pnpm install && turbo run post-release",
     "check": "turbo run build lint test"
   },
   "devDependencies": {
