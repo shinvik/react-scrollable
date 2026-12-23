@@ -209,25 +209,31 @@ importers:
         version: 10.6.11(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(storybook@10.6.11(@types/react@19.3.4)(prettier@2.8.8)(react@19.3.1))
       '@storybook/react-vite':
         specifier: ^10.6.8
-        version: 10.6.11(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.71.1)(storybook@10.6.11(@types/react@19.3.4)(prettier@2.8.8)(react@19.3.1))(supports-color@8.1.1)(typescript@5.9.3)(vite@7.3.8(@types/node@26.6.12)(tsx@4.23.16))
+        version: 10.6.11(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.71.1)(storybook@10.6.11(@types/react@19.3.4)(prettier@2.8.8)(react@19.3.1))(supports-color@8.1.1)(typescript@5.9.3)(vite@7.3.8(@types/node@24.19.5)(tsx@4.23.16))
       '@storybook/test-runner':
         specifier: ^0.26.1
-        version: 0.26.1(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(debug@4.4.3(supports-color@8.1.1))(storybook@10.6.11(@types/react@19.3.4)(prettier@2.8.8)(react@19.3.1))(supports-color@8.1.1)
+        version: 0.26.1(@types/node@24.19.5)(babel-plugin-macros@3.1.0)(debug@4.4.3(supports-color@8.1.1))(storybook@10.6.11(@types/react@19.3.4)(prettier@2.8.8)(react@19.3.1))(supports-color@8.1.1)
       '@testing-library/dom':
         specifier: ^10.4.1
         version: 10.4.2
       '@testing-library/react':
         specifier: ^16.3.2
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@types/node':
+        specifier: ^24.13.3
+        version: 24.19.5
       '@types/react':
         specifier: ^19.2.17
         version: 19.3.4
       '@types/react-dom':
         specifier: ^19.2.3
         version: 19.3.0(@types/react@19.3.4)
+      '@types/rollup-plugin-peer-deps-external':
+        specifier: ^2.2.6
+        version: 2.2.6(rollup@4.71.1)
       '@vitejs/plugin-react':
         specifier: ^5.2.0
-        version: 5.2.0(supports-color@8.1.1)(vite@7.3.8(@types/node@26.6.12)(tsx@4.23.16))
+        version: 5.2.0(supports-color@8.1.1)(vite@7.3.8(@types/node@24.19.5)(tsx@4.23.16))
       dotenv-cli:
         specifier: ^10.0.0
         version: 10.0.0
@@ -252,6 +258,9 @@ importers:
       react-dom:
         specifier: ^19.2.7
         version: 19.3.1(react@19.3.1)
+      rollup-plugin-peer-deps-external:
+        specifier: ^2.2.4
+        version: 2.2.4(rollup@4.71.1)
       storybook:
         specifier: ^10.6.8
         version: 10.6.11(@types/react@19.3.4)(prettier@2.8.8)(react@19.3.1)
@@ -263,10 +272,10 @@ importers:
         version: 8.77.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)
       vite:
         specifier: ^7.3.6
-        version: 7.3.8(@types/node@26.6.12)(tsx@4.23.16)
+        version: 7.3.8(@types/node@24.19.5)(tsx@4.23.16)
       vite-plugin-svgr:
         specifier: ^4.5.0
-        version: 4.5.0(rollup@4.71.1)(supports-color@8.1.1)(typescript@5.9.3)(vite@7.3.8(@types/node@26.6.12)(tsx@4.23.16))
+        version: 4.5.0(rollup@4.71.1)(supports-color@8.1.1)(typescript@5.9.3)(vite@7.3.8(@types/node@24.19.5)(tsx@4.23.16))
 
   packages/react-scrollable:
     devDependencies:
@@ -5677,14 +5686,6 @@ snapshots:
     optionalDependencies:
       typescript: 5.9.3
 
-  '@joshwooding/vite-plugin-react-docgen-typescript@0.7.0(typescript@5.9.3)(vite@7.3.8(@types/node@26.6.12)(tsx@4.23.16))':
-    dependencies:
-      glob: 13.0.7
-      react-docgen-typescript: 2.4.0(typescript@5.9.3)
-      vite: 7.3.8(@types/node@26.6.12)(tsx@4.23.16)
-    optionalDependencies:
-      typescript: 5.9.3
-
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
@@ -6140,12 +6141,6 @@ snapshots:
       ts-dedent: 2.3.0
       vite: 7.3.8(@types/node@24.19.5)(tsx@4.23.16)
 
-  '@storybook/builder-vite@10.6.11(storybook@10.6.11(@types/react@19.3.4)(prettier@2.8.8)(react@19.3.1))(vite@7.3.8(@types/node@26.6.12)(tsx@4.23.16))':
-    dependencies:
-      storybook: 10.6.11(@types/react@19.3.4)(prettier@2.8.8)(react@19.3.1)
-      ts-dedent: 2.3.0
-      vite: 7.3.8(@types/node@26.6.12)(tsx@4.23.16)
-
   '@storybook/global@5.0.0': {}
 
   '@storybook/icons@2.2.0(react@19.3.1)':
@@ -6176,29 +6171,6 @@ snapshots:
       storybook: 10.6.11(@types/react@19.3.4)(prettier@2.8.8)(react@19.3.1)
       tsconfig-paths: 4.2.0
       vite: 7.3.8(@types/node@24.19.5)(tsx@4.23.16)
-    optionalDependencies:
-      typescript: 5.9.3
-    transitivePeerDependencies:
-      - '@types/react'
-      - '@types/react-dom'
-      - rollup
-      - supports-color
-
-  '@storybook/react-vite@10.6.11(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.71.1)(storybook@10.6.11(@types/react@19.3.4)(prettier@2.8.8)(react@19.3.1))(supports-color@8.1.1)(typescript@5.9.3)(vite@7.3.8(@types/node@26.6.12)(tsx@4.23.16))':
-    dependencies:
-      '@joshwooding/vite-plugin-react-docgen-typescript': 0.7.0(typescript@5.9.3)(vite@7.3.8(@types/node@26.6.12)(tsx@4.23.16))
-      '@rollup/pluginutils': 5.6.1(rollup@4.71.1)
-      '@storybook/builder-vite': 10.6.11(storybook@10.6.11(@types/react@19.3.4)(prettier@2.8.8)(react@19.3.1))(vite@7.3.8(@types/node@26.6.12)(tsx@4.23.16))
-      '@storybook/react': 10.6.11(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@10.6.11(@types/react@19.3.4)(prettier@2.8.8)(react@19.3.1))(supports-color@8.1.1)(typescript@5.9.3)
-      empathic: 2.1.0
-      magic-string: 1.5.2
-      react: 19.3.1
-      react-docgen: 8.0.5(supports-color@8.1.1)
-      react-dom: 19.3.1(react@19.3.1)
-      resolve: 1.22.14
-      storybook: 10.6.11(@types/react@19.3.4)(prettier@2.8.8)(react@19.3.1)
-      tsconfig-paths: 4.2.0
-      vite: 7.3.8(@types/node@26.6.12)(tsx@4.23.16)
     optionalDependencies:
       typescript: 5.9.3
     transitivePeerDependencies:
@@ -6241,40 +6213,6 @@ snapshots:
       jest-runner: 30.5.2(supports-color@8.1.1)
       jest-serializer-html: 7.1.0
       jest-watch-typeahead: 3.0.1(jest@30.5.2(@types/node@24.19.5)(babel-plugin-macros@3.1.0)(supports-color@8.1.1))
-      nyc: 15.1.0(supports-color@8.1.1)
-      playwright: 1.66.1
-      playwright-core: 1.66.1
-      rimraf: 3.0.2
-      storybook: 10.6.11(@types/react@19.3.4)(prettier@2.8.8)(react@19.3.1)
-      uuid: 8.3.2
-    transitivePeerDependencies:
-      - '@swc/helpers'
-      - '@types/node'
-      - babel-plugin-macros
-      - debug
-      - esbuild-register
-      - node-notifier
-      - supports-color
-      - ts-node
-
-  '@storybook/test-runner@0.26.1(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(debug@4.4.3(supports-color@8.1.1))(storybook@10.6.11(@types/react@19.3.4)(prettier@2.8.8)(react@19.3.1))(supports-color@8.1.1)':
-    dependencies:
-      '@babel/core': 7.29.21(supports-color@8.1.1)
-      '@babel/generator': 7.29.21
-      '@babel/template': 7.29.17
-      '@babel/types': 7.29.20
-      '@jest/types': 30.5.1
-      '@swc/core': 1.16.32
-      '@swc/jest': 0.2.39(@swc/core@1.16.32)
-      expect-playwright: 0.8.0
-      jest: 30.5.2(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(supports-color@8.1.1)
-      jest-circus: 30.5.2(babel-plugin-macros@3.1.0)(supports-color@8.1.1)
-      jest-environment-node: 30.5.2
-      jest-junit: 16.0.0
-      jest-process-manager: 0.4.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
-      jest-runner: 30.5.2(supports-color@8.1.1)
-      jest-serializer-html: 7.1.0
-      jest-watch-typeahead: 3.0.1(jest@30.5.2(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(supports-color@8.1.1))
       nyc: 15.1.0(supports-color@8.1.1)
       playwright: 1.66.1
       playwright-core: 1.66.1
@@ -6748,18 +6686,6 @@ snapshots:
       '@types/babel__core': 7.20.5
       react-refresh: 0.18.0
       vite: 7.3.8(@types/node@24.19.5)(tsx@4.23.16)
-    transitivePeerDependencies:
-      - supports-color
-
-  '@vitejs/plugin-react@5.2.0(supports-color@8.1.1)(vite@7.3.8(@types/node@26.6.12)(tsx@4.23.16))':
-    dependencies:
-      '@babel/core': 7.29.21(supports-color@8.1.1)
-      '@babel/plugin-transform-react-jsx-self': 7.29.7(@babel/core@7.29.21(supports-color@8.1.1))
-      '@babel/plugin-transform-react-jsx-source': 7.29.7(@babel/core@7.29.21(supports-color@8.1.1))
-      '@rolldown/pluginutils': 1.0.0-rc.3
-      '@types/babel__core': 7.20.5
-      react-refresh: 0.18.0
-      vite: 7.3.8(@types/node@26.6.12)(tsx@4.23.16)
     transitivePeerDependencies:
       - supports-color
 
@@ -8028,25 +7954,6 @@ snapshots:
       - supports-color
       - ts-node
 
-  jest-cli@30.5.2(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(supports-color@8.1.1):
-    dependencies:
-      '@jest/core': 30.5.2(babel-plugin-macros@3.1.0)(supports-color@8.1.1)
-      '@jest/test-result': 30.5.2
-      '@jest/types': 30.5.1
-      chalk: 4.1.2
-      exit-x: 0.2.2
-      import-local: 3.2.0
-      jest-config: 30.5.2(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(supports-color@8.1.1)
-      jest-util: 30.5.1
-      jest-validate: 30.5.1
-      yargs: 17.7.3
-    transitivePeerDependencies:
-      - '@types/node'
-      - babel-plugin-macros
-      - esbuild-register
-      - supports-color
-      - ts-node
-
   jest-config@30.5.2(@types/node@24.19.5)(babel-plugin-macros@3.1.0)(supports-color@8.1.1):
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
@@ -8341,17 +8248,6 @@ snapshots:
       string-length: 6.0.0
       strip-ansi: 7.2.0
 
-  jest-watch-typeahead@3.0.1(jest@30.5.2(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(supports-color@8.1.1)):
-    dependencies:
-      ansi-escapes: 7.3.0
-      chalk: 5.6.2
-      jest: 30.5.2(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(supports-color@8.1.1)
-      jest-regex-util: 30.5.0
-      jest-watcher: 30.5.2
-      slash: 5.1.0
-      string-length: 6.0.0
-      strip-ansi: 7.2.0
-
   jest-watcher@30.5.2:
     dependencies:
       '@jest/test-result': 30.5.2
@@ -8377,19 +8273,6 @@ snapshots:
       '@jest/types': 30.5.1
       import-local: 3.2.0
       jest-cli: 30.5.2(@types/node@24.19.5)(babel-plugin-macros@3.1.0)(supports-color@8.1.1)
-    transitivePeerDependencies:
-      - '@types/node'
-      - babel-plugin-macros
-      - esbuild-register
-      - supports-color
-      - ts-node
-
-  jest@30.5.2(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(supports-color@8.1.1):
-    dependencies:
-      '@jest/core': 30.5.2(babel-plugin-macros@3.1.0)(supports-color@8.1.1)
-      '@jest/types': 30.5.1
-      import-local: 3.2.0
-      jest-cli: 30.5.2(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(supports-color@8.1.1)
     transitivePeerDependencies:
       - '@types/node'
       - babel-plugin-macros
@@ -9472,17 +9355,6 @@ snapshots:
       - supports-color
       - typescript
 
-  vite-plugin-svgr@4.5.0(rollup@4.71.1)(supports-color@8.1.1)(typescript@5.9.3)(vite@7.3.8(@types/node@26.6.12)(tsx@4.23.16)):
-    dependencies:
-      '@rollup/pluginutils': 5.6.1(rollup@4.71.1)
-      '@svgr/core': 8.1.0(supports-color@8.1.1)(typescript@5.9.3)
-      '@svgr/plugin-jsx': 8.1.0(@svgr/core@8.1.0(supports-color@8.1.1)(typescript@5.9.3))(supports-color@8.1.1)
-      vite: 7.3.8(@types/node@26.6.12)(tsx@4.23.16)
-    transitivePeerDependencies:
-      - rollup
-      - supports-color
-      - typescript
-
   vite@7.3.8(@types/node@24.19.5)(tsx@4.23.16):
     dependencies:
       esbuild: 0.28.2
@@ -9493,19 +9365,6 @@ snapshots:
       tinyglobby: 0.2.17
     optionalDependencies:
       '@types/node': 24.19.5
-      fsevents: 2.3.3
-      tsx: 4.23.16
-
-  vite@7.3.8(@types/node@26.6.12)(tsx@4.23.16):
-    dependencies:
-      esbuild: 0.28.2
-      fdir: 6.5.0(picomatch@4.0.7)
-      picomatch: 4.0.7
-      postcss: 8.5.35
-      rollup: 4.71.1
-      tinyglobby: 0.2.17
-    optionalDependencies:
-      '@types/node': 26.6.12
       fsevents: 2.3.3
       tsx: 4.23.16
 
