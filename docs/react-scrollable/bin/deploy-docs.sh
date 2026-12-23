@@ -17,9 +17,9 @@ fi
 package_version="v$(node -p "require('./${PACKAGE_DIR}/package.json').version")"
 
 # Install dependencies
-npm ci
+pnpm install --frozen-lockfile
 # Build Storybook Docs
-npm --prefix ./docs/react-scrollable run build-storybook-docs
+pnpm --dir ./docs/react-scrollable run build-storybook-docs
 
 # Checkout branch to DEPLOY_BRANCH
 if [[ -z "$DEPLOY_BRANCH" ]]; then

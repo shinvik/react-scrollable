@@ -1,0 +1,8 @@
+packages:
+  - docs/*
+  - packages/*
+allowBuilds:
+  '@parcel/watcher': false
+  '@swc/core': false
+  esbuild: false
+linkWorkspacePackages: true

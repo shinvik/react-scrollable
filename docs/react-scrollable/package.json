@@ -9,7 +9,7 @@
     "storybook-docs": "storybook dev --docs",
     "build-storybook": "storybook build",
     "build-storybook-docs": "storybook build --docs",
-    "build": "npm run build-storybook-docs",
+    "build": "pnpm run build-storybook-docs",
     "test-storybook": "test-storybook",
     "test-storybook:watch": "test-storybook --watch"
   },

@@ -4,22 +4,18 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "workspaces": [
-    "docs/*",
-    "packages/*"
-  ],
   "scripts": {
     "build": "turbo run build",
     "lint": "turbo run lint",
     "test": "turbo run test",
     "storybook": "turbo run storybook",
     "build-storybook": "turbo run build-storybook",
-    "release": "changeset version && npm install && turbo run update-readme",
+    "release": "changeset version && pnpm install && turbo run update-readme",
     "check": "turbo run build lint test"
   },
   "devDependencies": {
     "@changesets/cli": "^2.27.12",
     "turbo": "^2.4.4"
   },
-  "packageManager": "npm@11.12.1"
+  "packageManager": "pnpm@12.26.0"
 }
