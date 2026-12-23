@@ -20,6 +20,14 @@
       "cache": false,
       "outputs": []
     },
+    "create-tag": {
+      "cache": false,
+      "outputs": []
+    },
+    "post-release": {
+      "cache": false,
+      "dependsOn": ["update-readme", "create-tag"]
+    },
     "test-storybook": {
       "outputs": []
     },

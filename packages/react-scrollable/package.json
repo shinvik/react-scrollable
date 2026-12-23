@@ -37,7 +37,8 @@
     "test-unit": "vitest run",
     "test-unit:watch": "vitest",
     "prepublishOnly": "pnpm run build",
-    "update-readme": ".bin/update-doc-link-in-readme.sh"
+    "update-readme": ".bin/update-doc-link-in-readme.sh",
+    "create-tag": ".bin/create-tag.sh"
   },
   "peerDependencies": {
     "react": "^18.0.0 || ^19.0.0",
