@@ -1,5 +1,11 @@
 # @shinvik/react-scrollable
 
+## 0.5.0
+
+### Minor Changes
+
+- 510875c: Replace npm by pnpm package manager
+
 ## 0.4.1
 
 ### Patch Changes
